@@ -1,0 +1,1 @@
+<a class="jc" href="{{ route('journal.show', $j) }}"><div class="im">{!! scene($j->scene) !!}</div><small>{{ $j->kicker }} · {{ $j->dateLabel() }}</small><h3>{{ $j->title }}</h3>@if ($excerpt ?? false)<p style="margin:0;color:#3d3d38">{{ $j->excerpt }}</p>@endif</a>

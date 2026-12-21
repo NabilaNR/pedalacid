@@ -1,0 +1,1 @@
+<div class="empty"><h3 style="font-size:28px;color:var(--k);margin-bottom:10px">Your bag is empty.</h3><p>Start with the essentials.</p><a class="btn" href="{{ route('shop') }}" style="margin-top:8px">Shop collection</a></div>
